@@ -1,0 +1,224 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Musica classica</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+        }
+
+        .cabecalho {
+            background-color: #FFFFFF;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+            gap: 44px;
+        }
+
+        .principal {
+            display: flex;
+            justify-content: space-around;
+            height: 580px;
+            background-color: #FFFFFF;
+            align-items: center;
+        }
+
+        .caixa {
+            width: 300px;
+            height: 300px;
+            border-radius: 10px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .caixa1 {
+            background-image: url("musica.jpg");
+
+
+        }
+
+        .caixa2 {
+            background-image: url("angus-bon.png");
+
+        }
+
+
+
+        .titulo-secao {
+            text-align: center;
+            margin: 20px 0;
+            color: #070707;
+        }
+
+        .secundaria {
+            background-color: #FFFFFF;
+            padding: 40px 0;
+        }
+
+        /* diferencia a segunda seção */
+        .secundaria2 {
+            background-color: #FFFFFF;
+        }
+
+        .textos {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            color: #0b0000;
+        }
+
+        .p-texto {
+            width: 200px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <img class="logo"
+            src="https://static.vecteezy.com/system/resources/thumbnails/024/553/534/small/lion-head-logo-mascot-wildlife-animal-illustration-generative-ai-png.png" />
+
+        <ul class="menu">
+            <li>Início</li>
+            <li>Historia</li>
+            <li>Sobre</li>
+            <li>Contatos</li>
+        </ul>
+    </header>
+
+    <section class="principal">
+        <div class="caixa caixa1"></div>
+        
+
+        <div>
+            <h3>Missão</h3>
+            <p class="p-texto">
+                Um som calmo e tranquilo o pop rock, deixou de alegre a geração dos anos 70.
+            </p>
+            <section>
+        </div>
+        
+
+        <div class="caixa caixa2"></div>
+        <div>
+            <h3>Danilo e Danojo</h3>
+            <p class="p-texto">
+                Dois artista muito queridos pela comunidade global, com
+                dois the best,3 majors e 2 apavoro no fallen.
+            </p>
+        </div>
+        </div>
+
+
+    </section>
+
+    <!-- preimeira seção  -->
+    <section class="secundaria">
+        <h2 class="titulo-secao">Links</h2>
+
+        <div class="textos">
+            <div>
+                <h3>Youtube</h3>
+                <p class="p-texto"></p>
+            </div>
+
+            <div>
+                <h3>Telegram</h3>
+                <p class="p-texto"></p>
+            </div>
+
+            <div>
+                <h3>Instagram</h3>
+                <p class="p-texto"></p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- segunda seção  -->
+    <section class="secundaria secundaria2">
+        <h2 class="titulo-secao">Destaques</h2>
+
+        <div class="textos">
+            <div>
+                <h3>Atrativos</h3>
+                <p class="p-texto">Camisas Pop</p>
+            </div>
+
+            <div>
+                <h3>Genero</h3>
+                <p class="p-texto">Pop,Pop Rock</p>
+            </div>
+
+            <div>
+                <h3>Novidades</h3>
+                <p class="p-texto">Últimas noticias do mundo da musica</p>
+            </div>
+        </div>
+    </section>
+
+    <!--  Botão com mensagem (exemplo com onclick) -->
+    <section>
+        <h2>Deixe aqui seu joia na paigna</h2>
+        <button id="btn-aumentar">Like</button>
+        <p id="contador-valor">0</p>
+
+    </section>
+
+    <h2>Vídeo sobre musicas classicas</h2>
+
+    <iframe width="300" height="200" src="https://www.youtube.com/Raimundos" allowfullscreen>
+    </iframe>
+   
+    
+    <footer>
+        © Se você está triste vá a academia - Ota sites
+    </footer>
+
+</body>
+<script>
+    // Contador
+    let contador = 0;
+    const btnAumentar = document.getElementById('btn-aumentar');
+    const contadorValor = document.getElementById('contador-valor');
+
+    btnAumentar.addEventListener('click', function () {
+        contador++;
+        contadorValor.textContent = contador;
+        alert('Olá! Você deixou o like!')
+    });
+    const btnImagem = document.getElementById('btn-imagem');
+
+    btnImagem.addEventListener('click', function () {
+        alert('banda muito acustica')
+
+    });
+</script>
+
+
+
+</html>
